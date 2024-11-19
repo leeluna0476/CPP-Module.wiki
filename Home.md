@@ -6,4 +6,4 @@
 |03||
 |04||
 |05||
-|06|[casts](https://github.com/leeluna0476/CPP-Module/wiki/C---casts)|
+|06|[casts](https://github.com/leeluna0476/CPP-Module/wiki/CPP-casts)|

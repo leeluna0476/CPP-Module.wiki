@@ -7,3 +7,4 @@
 |04||
 |05||
 |06|**[[casts](https://github.com/leeluna0476/CPP-Module/wiki/CPP-casts)]**<br>[uintptr_t](https://github.com/leeluna0476/CPP-Module/wiki/uintptr_t)|
+|07|**[[templates](https://github.com/leeluna0476/CPP-Module/wiki/CPP-templates)]**|
